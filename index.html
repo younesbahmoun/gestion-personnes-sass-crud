@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'informations personnelles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <button class="open-btn" onclick="openModal()">Ouvrir le formulaire</button> -->
+    <button class="open-btn" id="open-modal">Ouvrir le formulaire</button>
+
+    <!-- <div class="modal-overlay" id="modalOverlay" onclick="closeModalOnOverlay(event)"> -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>📋 Informations personnelles</h2>
+                <!-- <button class="close-btn" onclick="closeModal()">&times;</button> -->
+                <button class="close-btn" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- <form id="personalInfoForm" onsubmit="handleSubmit(event)"> -->
+                <form id="personalInfoForm">
+                    <div class="form-group">
+                        <label>Nom *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Prénom *</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date de naissance *</label>
+                        <input type="date" id="dateNaissance" name="dateNaissance" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Adresse *</label>
+                        <input type="text" id="adresse" name="adresse" placeholder="Votre adresse" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ville *</label>
+                        <input type="text" id="ville" name="ville" placeholder="Votre ville" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Photo *</label>
+                        <div class="photo-upload" onclick="document.getElementById('photoInput').click()">
+                        <!-- <div class="photo-upload"> -->
+                            <!-- <input type="file" id="photoInput" accept="image/*" onchange="previewPhoto(event)" required> -->
+                            <input type="file" id="photoInput" accept="image/*">
+                            <div class="photo-icon">📷</div>
+                            <div class="photo-text">Cliquez pour télécharger une photo</div>
+                        </div>
+                        <div class="photo-preview" id="photoPreview"></div>
+                    </div>
+
+                    <div class="form-actions">
+                        <!-- <button type="button" class="btn btn-secondary" onclick="resetForm()">Réinitialiser</button> -->
+                        <button type="button" class="btn btn-secondary" id="reset-form">Réinitialiser</button>
+                        <button type="submit" class="btn btn-primary">Enregistrer</button>
+                        <button type="click" class="btn btn-primary" id="moddifier">Moddifier</button>
+                        <button type="button" class="btn btn-primary" id="supprimer">Supprimer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="cards-container" id="cardFather">
+    </div>
+        <script src="main.js" type="module"></script>
+</body>
+
+</html>
